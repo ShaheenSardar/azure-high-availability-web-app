@@ -1,0 +1,42 @@
+# SSH private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials.json
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+
